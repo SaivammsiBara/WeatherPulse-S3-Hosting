@@ -102,7 +102,7 @@ http://localhost:8000
 
 Press `Ctrl + C` to stop the local server.
 
-## AWS Deployment — Amazon S3 Static Website Hosting
+### AWS Deployment — Amazon S3 Static Website Hosting
 
 WeatherPulse is deployed using Amazon S3 Static Website Hosting.
 
