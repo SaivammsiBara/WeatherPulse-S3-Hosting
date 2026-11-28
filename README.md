@@ -56,45 +56,45 @@ WeatherPulse/
 
 ## Application Screenshots
 
-### 1. Global Weather Dashboard
+## 1. Global Weather Dashboard
 
 ![Global Weather Dashboard](screenshots/global-map.png)
 
-### 2. City Weather Information
+## 2. City Weather Information
 
 ![City Weather Information](screenshots/city-weather.png)
 
-### 3. Seven-Day Weather Forecast
+## 3. Seven-Day Weather Forecast
 
 ![Seven-Day Forecast](screenshots/forecast.png)
 
 ## Run Locally
 
-### 1. Clone the repository
+## 1. Clone the repository
 
 ```bash
 git clone https://github.com/SaivammsiBara/WeatherPulse-S3-Hosting.git
 ```
 
-### 2. Navigate to the project directory
+## 2. Navigate to the project directory
 
 ```bash
 cd WeatherPulse-S3-Hosting
 ```
 
-### 3. Navigate to the source directory
+## 3. Navigate to the source directory
 
 ```bash
 cd src
 ```
 
-### 4. Start a local HTTP server
+## 4. Start a local HTTP server
 
 ```bash
 python3 -m http.server 8000
 ```
 
-### 5. Open the application
+## 5. Open the application
 
 Visit:
 
@@ -102,11 +102,11 @@ http://localhost:8000
 
 Press `Ctrl + C` to stop the local server.
 
-### AWS Deployment — Amazon S3 Static Website Hosting
+## AWS Deployment — Amazon S3 Static Website Hosting
 
 WeatherPulse is deployed using Amazon S3 Static Website Hosting.
 
-### Deployment Architecture
+## Deployment Architecture
 
 ```text
 User Browser
@@ -126,7 +126,7 @@ Amazon S3 Static Website Endpoint
      +---- OpenStreetMap
 ```
 
-### Deployment Steps
+## Deployment Steps
 
 ** 1. Create an S3 bucket**
 
@@ -173,7 +173,7 @@ Only intended website files should be publicly accessible. Never store credentia
 - Open the endpoint in a browser.
 - Verify that the dashboard and its assets load correctly.
 
-### AWS Deployment Screenshots
+## AWS Deployment Screenshots
 
 ** S3 Bucket Objects **
 
@@ -187,7 +187,7 @@ Only intended website files should be publicly accessible. Never store credentia
 
 ![Additional S3 Configuration](screenshots/s3-static-hosting-config2.png)
 
-### AWS Services Used
+## AWS Services Used
 
 | AWS Service | Purpose |
 |---|---|
