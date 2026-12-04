@@ -14,3 +14,11 @@ Thumbs.db
 # Log files
 *.log
 
+# Node.js dependencies
+node_modules/
+
+# Build and cache directories
+dist/
+build/
+.cache/
+.vite/
