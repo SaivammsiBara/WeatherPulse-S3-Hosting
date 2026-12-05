@@ -17,6 +17,25 @@ The application uses the Open-Meteo API for weather data and Leaflet with OpenSt
 - Responsive dashboard layout
 - API error handling and request timeouts
 
+## Application Workflow
+
+WeatherPulse follows a client-side architecture that integrates external APIs with an interactive geographical interface.
+
+1. **Application Initialization**
+   - Loads the dashboard and initializes the interactive Leaflet map.
+   - Displays predefined global cities for weather monitoring.
+
+2. **Location Selection**
+   - Users can select locations through the interactive map.
+   - City search uses the Open-Meteo Geocoding API.
+   - Browser geolocation allows users to retrieve weather information for their current location.
+
+3. **Weather Data Retrieval**
+   - The application sends requests to the Open-Meteo Weather API.
+   - Retrieves current weather conditions and a 7-day forecast.
+   - Processes temperature, humidity, wind speed, pressure and precipitation data.
+
+
 ## Technologies Used
 
 | Technology | Purpose |
