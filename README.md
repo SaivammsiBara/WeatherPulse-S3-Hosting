@@ -34,7 +34,14 @@ WeatherPulse follows a client-side architecture that integrates external APIs wi
    - The application sends requests to the Open-Meteo Weather API.
    - Retrieves current weather conditions and a 7-day forecast.
    - Processes temperature, humidity, wind speed, pressure and precipitation data.
+4. **Data Visualization**
+   - Displays weather information through dashboard components and map markers.
+   - Supports temperature, rainfall and wind visualization modes.
+   - Updates displayed information based on the selected location.
 
+5. **Error Handling**
+   - Handles API failures and request timeouts.
+   - Provides a more reliable experience when external services are unavailable.
 
 ## Technologies Used
 
